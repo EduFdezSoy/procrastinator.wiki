@@ -1,0 +1,1 @@
+Copyright (c) 2016 Eduardo Fernández ([EduFdezSoy](https://twitter.com/EduFdezSoy)) under the terms and conditions of MIT License
